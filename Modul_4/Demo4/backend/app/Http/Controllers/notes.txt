@@ -1,0 +1,5 @@
+1. untuk membuat kontroller yang tidka manual
+perintdah dasar : 
+ - 'php artisan make:controller ___NAMA CONTROLLER__' membuat controller kosongan
+ - 'php artisan make:controller __nama controller__ --api' membuat file CRUD khusus untuk api controller
+ - 'php artisan make:php controller __nama controller__ --resource' membuat CRUD lengkap untuk web maupun apiM
