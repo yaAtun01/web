@@ -21,6 +21,9 @@ class MemberResource extends JsonResource
             // TODO: tambahkan field 'books' menggunakan whenLoaded('books')
             // Contoh format bisa dilihat pada BookResource.php,
             // bedanya di sini relasinya berupa banyak data (array), bukan satu.
+
+            'name' => $this->name,
+            'books' => BookResource::collection($this->whenLoaded('books')),
         ];
     }
 }
