@@ -1,0 +1,736 @@
+[2026-11-25 16:04:42] local.ERROR: SQLSTATE[HY000] [1049] Unknown database 'demo_modul4' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: demo_modul4, SQL: select variable_value as `Value` from performance_schema.session_status where variable_name = 'threads_connected') {"exception":"[object] (Illuminate\\Database\\QueryException(code: 1049): SQLSTATE[HY000] [1049] Unknown database 'demo_modul4' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: demo_modul4, SQL: select variable_value as `Value` from performance_schema.session_status where variable_name = 'threads_connected') at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php:864)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(820): Illuminate/Database/Connection->runQueryCallback('select variable...', Array, Object(Closure))
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(433): Illuminate/Database/Connection->run('select variable...', Array, Object(Closure))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(378): Illuminate/Database/Connection->select('select variable...', Array, true)
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(395): Illuminate/Database/Connection->selectOne('select variable...', Array, true)
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(673): Illuminate/Database/Connection->scalar('select variable...')
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(89): Illuminate/Database/Connection->threadCount()
+#6 [internal function]: Illuminate/Database/Console/MonitorCommand->{closure:Illuminate/Database/Console/MonitorCommand::parseDatabases():82}('mysql', 0)
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Arr.php(868): array_map(Object(Closure), Array, Array)
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(845): Illuminate/Support/Arr::map(Array, Object(Closure))
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(82): Illuminate/Support/Collection->map(Object(Closure))
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(65): Illuminate/Database/Console/MonitorCommand->parseDatabases(NULL)
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/MonitorCommand->handle()
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/MonitorCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#25 {main}
+
+[previous exception] [object] (PDOException(code: 1049): SQLSTATE[HY000] [1049] Unknown database 'demo_modul4' at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:67)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(67): PDO::connect('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(44): Illuminate/Database/Connectors/Connector->createPdoConnection('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate/Database/Connectors/Connector->createConnection('mysql:host=127....', Array, Array)
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(220): Illuminate/Database/Connectors/MySqlConnector->connect(Array)
+#4 [internal function]: Illuminate/Database/Connectors/ConnectionFactory->{closure:Illuminate/Database/Connectors/ConnectionFactory::createPdoResolverWithHosts():213}()
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1392): call_user_func(Object(Closure))
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1430): Illuminate/Database/Connection->getPdo()
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(549): Illuminate/Database/Connection->getReadPdo()
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(442): Illuminate/Database/Connection->getPdoForSelect(true)
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(853): Illuminate/Database/Connection->{closure:Illuminate/Database/Connection::select():433}('select variable...', Array)
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(820): Illuminate/Database/Connection->runQueryCallback('select variable...', Array, Object(Closure))
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(433): Illuminate/Database/Connection->run('select variable...', Array, Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(378): Illuminate/Database/Connection->select('select variable...', Array, true)
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(395): Illuminate/Database/Connection->selectOne('select variable...', Array, true)
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(673): Illuminate/Database/Connection->scalar('select variable...')
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(89): Illuminate/Database/Connection->threadCount()
+#16 [internal function]: Illuminate/Database/Console/MonitorCommand->{closure:Illuminate/Database/Console/MonitorCommand::parseDatabases():82}('mysql', 0)
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Arr.php(868): array_map(Object(Closure), Array, Array)
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(845): Illuminate/Support/Arr::map(Array, Object(Closure))
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(82): Illuminate/Support/Collection->map(Object(Closure))
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(65): Illuminate/Database/Console/MonitorCommand->parseDatabases(NULL)
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/MonitorCommand->handle()
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/MonitorCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#32 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#33 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#34 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#35 {main}
+"} 
+[2026-11-25 16:18:31] local.ERROR: SQLSTATE[HY000] [1049] Unknown database 'demo_modul4' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: demo_modul4, SQL: select variable_value as `Value` from performance_schema.session_status where variable_name = 'threads_connected') {"exception":"[object] (Illuminate\\Database\\QueryException(code: 1049): SQLSTATE[HY000] [1049] Unknown database 'demo_modul4' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: demo_modul4, SQL: select variable_value as `Value` from performance_schema.session_status where variable_name = 'threads_connected') at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php:864)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(820): Illuminate/Database/Connection->runQueryCallback('select variable...', Array, Object(Closure))
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(433): Illuminate/Database/Connection->run('select variable...', Array, Object(Closure))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(378): Illuminate/Database/Connection->select('select variable...', Array, true)
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(395): Illuminate/Database/Connection->selectOne('select variable...', Array, true)
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(673): Illuminate/Database/Connection->scalar('select variable...')
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(89): Illuminate/Database/Connection->threadCount()
+#6 [internal function]: Illuminate/Database/Console/MonitorCommand->{closure:Illuminate/Database/Console/MonitorCommand::parseDatabases():82}('mysql', 0)
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Arr.php(868): array_map(Object(Closure), Array, Array)
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(845): Illuminate/Support/Arr::map(Array, Object(Closure))
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(82): Illuminate/Support/Collection->map(Object(Closure))
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(65): Illuminate/Database/Console/MonitorCommand->parseDatabases(NULL)
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/MonitorCommand->handle()
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/MonitorCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#25 {main}
+
+[previous exception] [object] (PDOException(code: 1049): SQLSTATE[HY000] [1049] Unknown database 'demo_modul4' at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:67)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(67): PDO::connect('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(44): Illuminate/Database/Connectors/Connector->createPdoConnection('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate/Database/Connectors/Connector->createConnection('mysql:host=127....', Array, Array)
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(220): Illuminate/Database/Connectors/MySqlConnector->connect(Array)
+#4 [internal function]: Illuminate/Database/Connectors/ConnectionFactory->{closure:Illuminate/Database/Connectors/ConnectionFactory::createPdoResolverWithHosts():213}()
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1392): call_user_func(Object(Closure))
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1430): Illuminate/Database/Connection->getPdo()
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(549): Illuminate/Database/Connection->getReadPdo()
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(442): Illuminate/Database/Connection->getPdoForSelect(true)
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(853): Illuminate/Database/Connection->{closure:Illuminate/Database/Connection::select():433}('select variable...', Array)
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(820): Illuminate/Database/Connection->runQueryCallback('select variable...', Array, Object(Closure))
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(433): Illuminate/Database/Connection->run('select variable...', Array, Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(378): Illuminate/Database/Connection->select('select variable...', Array, true)
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(395): Illuminate/Database/Connection->selectOne('select variable...', Array, true)
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(673): Illuminate/Database/Connection->scalar('select variable...')
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(89): Illuminate/Database/Connection->threadCount()
+#16 [internal function]: Illuminate/Database/Console/MonitorCommand->{closure:Illuminate/Database/Console/MonitorCommand::parseDatabases():82}('mysql', 0)
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Arr.php(868): array_map(Object(Closure), Array, Array)
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(845): Illuminate/Support/Arr::map(Array, Object(Closure))
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(82): Illuminate/Support/Collection->map(Object(Closure))
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/MonitorCommand.php(65): Illuminate/Database/Console/MonitorCommand->parseDatabases(NULL)
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/MonitorCommand->handle()
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/MonitorCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#32 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#33 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#34 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#35 {main}
+"} 
+[2026-11-25 16:23:49] local.ERROR: Call to undefined function required() {"exception":"[object] (Error(code: 0): Call to undefined function required() at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_144651_media.php:16)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(543): Illuminate/Database/Migrations/Migration@anonymous->{closure:Illuminate/Database/Migrations/Migration@anonymous(Object(Illuminate/Database/Schema/Blueprint))
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/helpers.php(394): Illuminate/Database/Schema/Builder->{closure:Illuminate/Database/Schema/Builder::create():540}(Object(Illuminate/Database/Schema/Blueprint))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(540): tap(Object(Illuminate/Database/Schema/Blueprint), Object(Closure))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(364): Illuminate/Database/Schema/Builder->create('media', Object(Closure))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_144651_media.php(14): Illuminate/Support/Facades/Facade::__callStatic('create', Array)
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(526): Illuminate/Database/Migrations/Migration@anonymous->up()
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(445): Illuminate/Database/Migrations/Migrator->runMethod(Object(Illuminate/Database/MySqlConnection), Object(Illuminate/Database/Migrations/Migration@anonymous), 'up')
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(455): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runMigration():441}()
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->runMigration(Object(Illuminate/Database/Migrations/Migration@anonymous), 'up', '2026_11_25_1446...')
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php(43): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runUp():255}()
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(875): Illuminate/Console/View/Components/Task->render('2026_11_25_1446...', Object(Closure))
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->write('Illuminate//Cons...', '2026_11_25_1446...', Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(213): Illuminate/Database/Migrations/Migrator->runUp('C://kumpulansmt5...', 1, false)
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(140): Illuminate/Database/Migrations/Migrator->runPending(Array, Array)
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(120): Illuminate/Database/Migrations/Migrator->run(Array, Array)
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(694): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::runMigrations():112}()
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(112): Illuminate/Database/Migrations/Migrator->usingConnection(NULL, Object(Closure))
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(91): Illuminate/Database/Console/Migrations/MigrateCommand->runMigrations()
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/MigrateCommand->handle()
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/Migrations/MigrateCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#32 {main}
+"} 
+[2026-11-25 16:25:53] local.ERROR: Call to undefined function required() {"exception":"[object] (Error(code: 0): Call to undefined function required() at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_144651_media.php:16)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(543): Illuminate/Database/Migrations/Migration@anonymous->{closure:Illuminate/Database/Migrations/Migration@anonymous(Object(Illuminate/Database/Schema/Blueprint))
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/helpers.php(394): Illuminate/Database/Schema/Builder->{closure:Illuminate/Database/Schema/Builder::create():540}(Object(Illuminate/Database/Schema/Blueprint))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(540): tap(Object(Illuminate/Database/Schema/Blueprint), Object(Closure))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(364): Illuminate/Database/Schema/Builder->create('media', Object(Closure))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_144651_media.php(14): Illuminate/Support/Facades/Facade::__callStatic('create', Array)
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(526): Illuminate/Database/Migrations/Migration@anonymous->up()
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(445): Illuminate/Database/Migrations/Migrator->runMethod(Object(Illuminate/Database/MySqlConnection), Object(Illuminate/Database/Migrations/Migration@anonymous), 'up')
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(455): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runMigration():441}()
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->runMigration(Object(Illuminate/Database/Migrations/Migration@anonymous), 'up', '2026_11_25_1446...')
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php(43): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runUp():255}()
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(875): Illuminate/Console/View/Components/Task->render('2026_11_25_1446...', Object(Closure))
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->write('Illuminate//Cons...', '2026_11_25_1446...', Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(213): Illuminate/Database/Migrations/Migrator->runUp('C://kumpulansmt5...', 2, false)
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(140): Illuminate/Database/Migrations/Migrator->runPending(Array, Array)
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(120): Illuminate/Database/Migrations/Migrator->run(Array, Array)
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(694): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::runMigrations():112}()
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(112): Illuminate/Database/Migrations/Migrator->usingConnection(NULL, Object(Closure))
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(91): Illuminate/Database/Console/Migrations/MigrateCommand->runMigrations()
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/MigrateCommand->handle()
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/Migrations/MigrateCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#32 {main}
+"} 
+[2026-11-25 16:25:55] local.ERROR: Call to undefined function required() {"exception":"[object] (Error(code: 0): Call to undefined function required() at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_144651_media.php:16)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(543): Illuminate/Database/Migrations/Migration@anonymous->{closure:Illuminate/Database/Migrations/Migration@anonymous(Object(Illuminate/Database/Schema/Blueprint))
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/helpers.php(394): Illuminate/Database/Schema/Builder->{closure:Illuminate/Database/Schema/Builder::create():540}(Object(Illuminate/Database/Schema/Blueprint))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(540): tap(Object(Illuminate/Database/Schema/Blueprint), Object(Closure))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(364): Illuminate/Database/Schema/Builder->create('media', Object(Closure))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_144651_media.php(14): Illuminate/Support/Facades/Facade::__callStatic('create', Array)
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(526): Illuminate/Database/Migrations/Migration@anonymous->up()
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(445): Illuminate/Database/Migrations/Migrator->runMethod(Object(Illuminate/Database/MySqlConnection), Object(Illuminate/Database/Migrations/Migration@anonymous), 'up')
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(455): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runMigration():441}()
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->runMigration(Object(Illuminate/Database/Migrations/Migration@anonymous), 'up', '2026_11_25_1446...')
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php(43): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runUp():255}()
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(875): Illuminate/Console/View/Components/Task->render('2026_11_25_1446...', Object(Closure))
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->write('Illuminate//Cons...', '2026_11_25_1446...', Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(213): Illuminate/Database/Migrations/Migrator->runUp('C://kumpulansmt5...', 2, false)
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(140): Illuminate/Database/Migrations/Migrator->runPending(Array, Array)
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(120): Illuminate/Database/Migrations/Migrator->run(Array, Array)
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(694): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::runMigrations():112}()
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(112): Illuminate/Database/Migrations/Migrator->usingConnection(NULL, Object(Closure))
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(91): Illuminate/Database/Console/Migrations/MigrateCommand->runMigrations()
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/MigrateCommand->handle()
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/Migrations/MigrateCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#32 {main}
+"} 
+[2026-11-25 16:27:28] local.ERROR: Too few arguments to function Illuminate\Database\Schema\Blueprint::timestamp(), 0 passed in C:\kumpulansmt5\Pratikum\Prak_web\web\Modul_4\Demo4\backend\database\migrations\2026_11_25_150703_user.php on line 20 and at least 1 expected {"exception":"[object] (ArgumentCountError(code: 0): Too few arguments to function Illuminate\\Database\\Schema\\Blueprint::timestamp(), 0 passed in C:\\kumpulansmt5\\Pratikum\\Prak_web\\web\\Modul_4\\Demo4\\backend\\database\\migrations\\2026_11_25_150703_user.php on line 20 and at least 1 expected at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Blueprint.php:1295)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_150703_user.php(20): Illuminate/Database/Schema/Blueprint->timestamp()
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(543): Illuminate/Database/Migrations/Migration@anonymous->{closure:Illuminate/Database/Migrations/Migration@anonymous(Object(Illuminate/Database/Schema/Blueprint))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/helpers.php(394): Illuminate/Database/Schema/Builder->{closure:Illuminate/Database/Schema/Builder::create():540}(Object(Illuminate/Database/Schema/Blueprint))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(540): tap(Object(Illuminate/Database/Schema/Blueprint), Object(Closure))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(364): Illuminate/Database/Schema/Builder->create('users', Object(Closure))
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/database/migrations/2026_11_25_150703_user.php(15): Illuminate/Support/Facades/Facade::__callStatic('create', Array)
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(526): Illuminate/Database/Migrations/Migration@anonymous->up()
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(445): Illuminate/Database/Migrations/Migrator->runMethod(Object(Illuminate/Database/MySqlConnection), Object(Illuminate/Database/Migrations/Migration@anonymous), 'up')
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(455): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runMigration():441}()
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->runMigration(Object(Illuminate/Database/Migrations/Migration@anonymous), 'up', '2026_11_25_1507...')
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php(43): Illuminate/Database/Migrations/Migrator->{closure:Illuminate/Database/Migrations/Migrator::runUp():255}()
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(875): Illuminate/Console/View/Components/Task->render('2026_11_25_1507...', Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(255): Illuminate/Database/Migrations/Migrator->write('Illuminate//Cons...', '2026_11_25_1507...', Object(Closure))
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(213): Illuminate/Database/Migrations/Migrator->runUp('C://kumpulansmt5...', 3, false)
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(140): Illuminate/Database/Migrations/Migrator->runPending(Array, Array)
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(120): Illuminate/Database/Migrations/Migrator->run(Array, Array)
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(694): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::runMigrations():112}()
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(112): Illuminate/Database/Migrations/Migrator->usingConnection(NULL, Object(Closure))
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(91): Illuminate/Database/Console/Migrations/MigrateCommand->runMigrations()
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/MigrateCommand->handle()
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/Migrations/MigrateCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#32 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#33 {main}
+"} 
+[2026-11-26 04:52:43] local.ERROR: Command "make:routes" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:routes\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('make:routes')
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 
+[2026-11-26 04:53:11] local.ERROR: Command "make:route" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:route\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('make:route')
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 
+[2026-11-26 04:54:06] local.ERROR: Command "make:route" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:route\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('make:route')
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 
+[2026-11-26 10:04:11] local.ERROR: Command "make:fresh" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view
+    migrate:fresh
+    migrate:refresh {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:fresh\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view
+    migrate:fresh
+    migrate:refresh at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('make:fresh')
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 
+[2026-11-26 10:04:51] local.ERROR: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: demo_modul4, SQL: select exists (select 1 from information_schema.tables where table_schema = schema() and table_name = 'migrations' and table_type in ('BASE TABLE', 'SYSTEM VERSIONED')) as `exists`) {"exception":"[object] (Illuminate\\Database\\QueryException(code: 2002): SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: demo_modul4, SQL: select exists (select 1 from information_schema.tables where table_schema = schema() and table_name = 'migrations' and table_type in ('BASE TABLE', 'SYSTEM VERSIONED')) as `exists`) at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php:864)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1092): Illuminate/Database/Connection->runQueryCallback('select exists (...', Array, Object(Closure))
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1064): Illuminate/Database/Connection->tryAgainIfCausedByLostConnection(Object(Illuminate/Database/QueryException), 'select exists (...', Array, Object(Closure))
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(822): Illuminate/Database/Connection->handleQueryException(Object(Illuminate/Database/QueryException), 'select exists (...', Array, Object(Closure))
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(433): Illuminate/Database/Connection->run('select exists (...', Array, Object(Closure))
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(378): Illuminate/Database/Connection->select('select exists (...', Array, true)
+#5 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(395): Illuminate/Database/Connection->selectOne('select exists (...', Array, true)
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(176): Illuminate/Database/Connection->scalar('select exists (...')
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php(185): Illuminate/Database/Schema/Builder->hasTable('migrations')
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(819): Illuminate/Database/Migrations/DatabaseMigrationRepository->repositoryExists()
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(169): Illuminate/Database/Migrations/Migrator->repositoryExists()
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/helpers.php(329): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::repositoryExists():169}(1)
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(169): retry(1, Object(Closure), 0, Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(145): Illuminate/Database/Console/Migrations/MigrateCommand->repositoryExists()
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(113): Illuminate/Database/Console/Migrations/MigrateCommand->prepareDatabase()
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(694): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::runMigrations():112}()
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(112): Illuminate/Database/Migrations/Migrator->usingConnection(NULL, Object(Closure))
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(91): Illuminate/Database/Console/Migrations/MigrateCommand->runMigrations()
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/MigrateCommand->handle()
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArrayInput), Object(Illuminate/Console/OutputStyle))
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArrayInput), Object(Illuminate/Console/OutputStyle))
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Concerns/CallsCommands.php(68): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArrayInput), Object(Illuminate/Console/OutputStyle))
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Concerns/CallsCommands.php(29): Illuminate/Console/Command->runCommand('migrate', Array, Object(Illuminate/Console/OutputStyle))
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/FreshCommand.php(97): Illuminate/Console/Command->call('migrate', Array)
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/FreshCommand->handle()
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#32 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#33 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#34 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#35 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#36 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#37 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/Migrations/FreshCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#38 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#39 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#40 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#41 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#42 {main}
+
+[previous exception] [object] (PDOException(code: 2002): SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it at C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php:67)
+[stacktrace]
+#0 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(67): PDO::connect('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(85): Illuminate/Database/Connectors/Connector->createPdoConnection('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#2 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php(48): Illuminate/Database/Connectors/Connector->tryAgainIfCausedByLostConnection(Object(PDOException), 'mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#3 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): Illuminate/Database/Connectors/Connector->createConnection('mysql:host=127....', Array, Array)
+#4 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(220): Illuminate/Database/Connectors/MySqlConnector->connect(Array)
+#5 [internal function]: Illuminate/Database/Connectors/ConnectionFactory->{closure:Illuminate/Database/Connectors/ConnectionFactory::createPdoResolverWithHosts():213}()
+#6 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1392): call_user_func(Object(Closure))
+#7 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1430): Illuminate/Database/Connection->getPdo()
+#8 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(549): Illuminate/Database/Connection->getReadPdo()
+#9 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(442): Illuminate/Database/Connection->getPdoForSelect(true)
+#10 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(853): Illuminate/Database/Connection->{closure:Illuminate/Database/Connection::select():433}('select exists (...', Array)
+#11 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1092): Illuminate/Database/Connection->runQueryCallback('select exists (...', Array, Object(Closure))
+#12 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(1064): Illuminate/Database/Connection->tryAgainIfCausedByLostConnection(Object(Illuminate/Database/QueryException), 'select exists (...', Array, Object(Closure))
+#13 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(822): Illuminate/Database/Connection->handleQueryException(Object(Illuminate/Database/QueryException), 'select exists (...', Array, Object(Closure))
+#14 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(433): Illuminate/Database/Connection->run('select exists (...', Array, Object(Closure))
+#15 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(378): Illuminate/Database/Connection->select('select exists (...', Array, true)
+#16 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Connection.php(395): Illuminate/Database/Connection->selectOne('select exists (...', Array, true)
+#17 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Schema/Builder.php(176): Illuminate/Database/Connection->scalar('select exists (...')
+#18 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php(185): Illuminate/Database/Schema/Builder->hasTable('migrations')
+#19 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(819): Illuminate/Database/Migrations/DatabaseMigrationRepository->repositoryExists()
+#20 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(169): Illuminate/Database/Migrations/Migrator->repositoryExists()
+#21 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Support/helpers.php(329): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::repositoryExists():169}(1)
+#22 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(169): retry(1, Object(Closure), 0, Object(Closure))
+#23 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(145): Illuminate/Database/Console/Migrations/MigrateCommand->repositoryExists()
+#24 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(113): Illuminate/Database/Console/Migrations/MigrateCommand->prepareDatabase()
+#25 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Migrations/Migrator.php(694): Illuminate/Database/Console/Migrations/MigrateCommand->{closure:Illuminate/Database/Console/Migrations/MigrateCommand::runMigrations():112}()
+#26 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(112): Illuminate/Database/Migrations/Migrator->usingConnection(NULL, Object(Closure))
+#27 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/MigrateCommand.php(91): Illuminate/Database/Console/Migrations/MigrateCommand->runMigrations()
+#28 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/MigrateCommand->handle()
+#29 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#30 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#31 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#32 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#33 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#34 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArrayInput), Object(Illuminate/Console/OutputStyle))
+#35 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArrayInput), Object(Illuminate/Console/OutputStyle))
+#36 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Concerns/CallsCommands.php(68): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArrayInput), Object(Illuminate/Console/OutputStyle))
+#37 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Concerns/CallsCommands.php(29): Illuminate/Console/Command->runCommand('migrate', Array, Object(Illuminate/Console/OutputStyle))
+#38 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Database/Console/Migrations/FreshCommand.php(97): Illuminate/Console/Command->call('migrate', Array)
+#39 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate/Database/Console/Migrations/FreshCommand->handle()
+#40 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::{closure:Illuminate/Container/BoundMethod::call():35}()
+#41 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#42 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#43 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Container/Container.php(803): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#44 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(292): Illuminate/Container/Container->call(Array)
+#45 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#46 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Console/Command.php(261): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#47 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#48 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Illuminate/Database/Console/Migrations/FreshCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#49 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#50 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#51 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#52 C:/kumpulansmt5/Pratikum/Prak_web/web/Modul_4/Demo4/backend/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#53 {main}
+"} 
