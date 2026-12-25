@@ -1,0 +1,218 @@
+{
+  "info": {
+    "name": "FlipPlay API - Demo Modul 5",
+    "description": "Pengujian JWT Auth, protected route, role-based access, Creator Studio CRUD, dan upload poster. Jalankan berurutan. Login otomatis menyimpan token ke variabel koleksi.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:8000/api" },
+    { "key": "userToken", "value": "" },
+    { "key": "creatorToken", "value": "" },
+    { "key": "filmId", "value": "1" }
+  ],
+  "item": [
+    {
+      "name": "1. Authentication",
+      "item": [
+        {
+          "name": "Register User (role user)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Budi Penonton\",\n  \"email\": \"budi@flipplay.test\",\n  \"password\": \"password123\"\n}" },
+            "url": "{{baseUrl}}/auth/register"
+          }
+        },
+        {
+          "name": "Register Creator (role creator)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Sari Kreator\",\n  \"email\": \"sari@flipplay.test\",\n  \"password\": \"password123\",\n  \"role\": \"creator\"\n}" },
+            "url": "{{baseUrl}}/auth/register"
+          }
+        },
+        {
+          "name": "Login User",
+          "event": [{ "listen": "test", "script": { "exec": ["const j = pm.response.json();", "if (j.token) pm.collectionVariables.set('userToken', j.token);", "pm.test('Status 200', () => pm.response.to.have.status(200));"] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"user@flipplay.test\",\n  \"password\": \"password123\"\n}" },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Login Creator",
+          "event": [{ "listen": "test", "script": { "exec": ["const j = pm.response.json();", "if (j.token) pm.collectionVariables.set('creatorToken', j.token);", "pm.test('Status 200', () => pm.response.to.have.status(200));"] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"creator@flipplay.test\",\n  \"password\": \"password123\"\n}" },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Login Gagal (password salah) -> 401",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"user@flipplay.test\",\n  \"password\": \"salah\"\n}" },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Me (Bearer userToken)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{userToken}}", "type": "string" }] },
+            "url": "{{baseUrl}}/me"
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Public & Protected Route",
+      "item": [
+        {
+          "name": "Public - List Films (tanpa token)",
+          "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/json" }], "url": "{{baseUrl}}/films?search=&genre=" }
+        },
+        {
+          "name": "Public - Detail Film (tanpa token)",
+          "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/json" }], "url": "{{baseUrl}}/films/{{filmId}}" }
+        },
+        {
+          "name": "Protected - Me tanpa token -> 401",
+          "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/json" }], "url": "{{baseUrl}}/me" }
+        }
+      ]
+    },
+    {
+      "name": "3. Role-Based Access",
+      "item": [
+        {
+          "name": "User akses Creator Studio -> 403",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{userToken}}", "type": "string" }] },
+            "url": "{{baseUrl}}/creator/films"
+          }
+        },
+        {
+          "name": "Creator akses Creator Studio -> 200",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{creatorToken}}", "type": "string" }] },
+            "url": "{{baseUrl}}/creator/films"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Creator Studio CRUD + Upload Poster",
+      "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{creatorToken}}", "type": "string" }] },
+      "item": [
+        {
+          "name": "Create Film + Upload Poster",
+          "event": [{ "listen": "test", "script": { "exec": ["const j = pm.response.json();", "if (j.data && j.data.id) pm.collectionVariables.set('filmId', j.data.id);", "pm.test('Status 201', () => pm.response.to.have.status(201));"] } }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "title", "value": "Sousou no Frieren", "type": "text" },
+                { "key": "duration", "value": "24", "type": "text" },
+                { "key": "rating", "value": "9.1", "type": "text" },
+                { "key": "genre", "value": "Fantasy", "type": "text" },
+                { "key": "synopsis", "value": "Perjalanan elf penyihir setelah kalahnya Raja Iblis.", "type": "text" },
+                { "key": "poster", "type": "file", "src": [] }
+              ]
+            },
+            "url": "{{baseUrl}}/creator/films"
+          }
+        },
+        {
+          "name": "Read - Film Saya",
+          "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/json" }], "url": "{{baseUrl}}/creator/films" }
+        },
+        {
+          "name": "Read - Detail Film Saya",
+          "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/json" }], "url": "{{baseUrl}}/creator/films/{{filmId}}" }
+        },
+        {
+          "name": "Update Film (JSON)",
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"rating\": 9.3,\n  \"genre\": \"Adventure\"\n}" },
+            "url": "{{baseUrl}}/creator/films/{{filmId}}"
+          }
+        },
+        {
+          "name": "Update Poster (POST + _method=PATCH)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "_method", "value": "PATCH", "type": "text" },
+                { "key": "poster", "type": "file", "src": [] }
+              ]
+            },
+            "url": "{{baseUrl}}/creator/films/{{filmId}}"
+          }
+        },
+        {
+          "name": "Upload Gagal (bukan gambar / > 5MB) -> 422",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "title", "value": "Tes Validasi", "type": "text" },
+                { "key": "duration", "value": "90", "type": "text" },
+                { "key": "rating", "value": "7", "type": "text" },
+                { "key": "poster", "type": "file", "src": [], "description": "Pilih file PDF/TXT atau gambar > 5MB" }
+              ]
+            },
+            "url": "{{baseUrl}}/creator/films"
+          }
+        },
+        {
+          "name": "Delete Film",
+          "request": { "method": "DELETE", "header": [{ "key": "Accept", "value": "application/json" }], "url": "{{baseUrl}}/creator/films/{{filmId}}" }
+        }
+      ]
+    },
+    {
+      "name": "5. Logout",
+      "item": [
+        {
+          "name": "Logout User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{userToken}}", "type": "string" }] },
+            "url": "{{baseUrl}}/auth/logout"
+          }
+        },
+        {
+          "name": "Me setelah logout -> 401",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{userToken}}", "type": "string" }] },
+            "url": "{{baseUrl}}/me"
+          }
+        }
+      ]
+    }
+  ]
+}

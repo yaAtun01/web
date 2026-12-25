@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — FlipPlay</title>
+</head>
+<body>
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container auth-wrap">
+        <section class="panel auth-card" aria-labelledby="login-title">
+            <h1 id="login-title">Masuk ke FlipPlay</h1>
+
+            <div id="login-alert" class="alert hidden" role="status"></div>
+
+            <form id="login-form" novalidate>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="creator@flipplay.test" autocomplete="username">
+                    <small class="field-error" data-error-for="email"></small>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Minimal 8 karakter" autocomplete="current-password">
+                    <small class="field-error" data-error-for="password"></small>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="btn-login">Login</button>
+            </form>
+
+
+            <p class="muted center">Belum punya akun? <a href="/register.html">Daftar di sini</a></p>
+        </section>
+    </main>
+
+    <script type="module" src="/src/pages/login.js"></script>
+</body>
+</html>
