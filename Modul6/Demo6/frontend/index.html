@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlipPlay — Katalog Film</title>
+</head>
+<body>
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">FlipPlay Platform</p>
+                <h1>Jelajahi Katalog <span>FlipPlay</span></h1>
+                <p class="muted">Streaming & koleksi film terpadu langsung dari REST API FlipPlay.</p>
+            </div>
+            <form id="filter-form" class="filter-bar">
+                <input type="search" id="search-input" placeholder="Cari judul film..." aria-label="Cari judul film">
+                <select id="genre-select" aria-label="Filter genre">
+                    <option value="">Semua Genre</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Action">Action</option>
+                    <option value="Animation">Animation</option>
+                    <option value="Fantasy">Fantasy</option>
+                    <option value="Drama">Drama</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="General">General</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Cari</button>
+                <button type="button" class="btn btn-outline" id="btn-refresh">↻ Muat Ulang</button>
+            </form>
+        </section>
+
+        <div id="catalog-status" aria-live="polite"></div>
+        <ul id="film-grid" class="grid"></ul>
+        <nav id="pagination" class="pagination" aria-label="Navigasi halaman"></nav>
+    </main>
+
+    <!-- Modal detail film -->
+    <dialog id="detail-modal" class="modal">
+        <div class="modal-body" id="modal-content"></div>
+    </dialog>
+
+    <script type="module" src="/src/pages/home.js"></script>
+</body>
+</html>

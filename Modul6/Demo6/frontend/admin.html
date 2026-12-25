@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel — FlipPlay</title>
+</head>
+<body>
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container studio-layout">
+        <!-- FORM REGISTRASI CREATOR -->
+        <section class="panel" aria-labelledby="creator-form-title">
+            <h2 id="creator-form-title">Registrasi Akun Creator</h2>
+            <p class="muted small">Akun <code>creator</code> hanya dapat didaftarkan oleh <code>admin</code>.</p>
+            <div id="creator-alert" class="alert hidden" role="status"></div>
+
+            <form id="creator-form" novalidate>
+                <div class="field">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" placeholder="Contoh: Sari Kreator" autocomplete="name">
+                    <small class="field-error" data-error-for="name"></small>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="sari@flipplay.test" autocomplete="email">
+                    <small class="field-error" data-error-for="email"></small>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Minimal 8 karakter" autocomplete="new-password">
+                    <small class="field-error" data-error-for="password"></small>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="btn-create-creator">Daftarkan Creator</button>
+            </form>
+        </section>
+
+        <!-- DAFTAR PENGGUNA & KELOLA ROLE -->
+        <section class="panel" aria-labelledby="users-title">
+            <div class="panel-head">
+                <div>
+                    <h2 id="users-title">Kelola Role Pengguna</h2>
+                    <p class="muted small">Ubah role pengguna antara <code>user</code> dan <code>creator</code>.</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-refresh">↻ Muat Ulang</button>
+            </div>
+
+            <div id="users-alert" class="alert hidden" role="status"></div>
+            <div id="users-status" aria-live="polite"></div>
+            <ul id="users-list" class="user-list"></ul>
+        </section>
+    </main>
+
+    <script type="module" src="/src/pages/admin.js"></script>
+</body>
+</html>

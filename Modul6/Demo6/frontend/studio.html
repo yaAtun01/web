@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Studio — FlipPlay</title>
+</head>
+<body>
+    <header id="navbar" class="navbar"></header>
+
+    <main class="container studio-layout">
+        <!-- FORM CREATE / UPDATE + UPLOAD POSTER -->
+        <section class="panel" aria-labelledby="form-title">
+            <h2 id="form-title">Tambah Film Baru</h2>
+            <div id="form-alert" class="alert hidden" role="status"></div>
+
+            <form id="film-form" novalidate>
+                <input type="hidden" name="id">
+
+                <div class="field">
+                    <label for="title">Judul Film</label>
+                    <input type="text" id="title" name="title" placeholder="Contoh: Sousou no Frieren">
+                    <small class="field-error" data-error-for="title"></small>
+                </div>
+
+                <div class="row-2">
+                    <div class="field">
+                        <label for="duration">Durasi (menit)</label>
+                        <input type="number" id="duration" name="duration" min="1" placeholder="120">
+                        <small class="field-error" data-error-for="duration"></small>
+                    </div>
+                    <div class="field">
+                        <label for="rating">Rating (0 - 10)</label>
+                        <input type="number" id="rating" name="rating" step="0.1" min="0" max="10" placeholder="8.8">
+                        <small class="field-error" data-error-for="rating"></small>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="genre">Genre</label>
+                    <select id="genre" name="genre">
+                        <option value="">Pilih Genre (default: General)</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Action">Action</option>
+                        <option value="Animation">Animation</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="General">General</option>
+                    </select>
+                    <small class="field-error" data-error-for="genre"></small>
+                </div>
+
+                <div class="field">
+                    <label for="synopsis">Sinopsis (opsional)</label>
+                    <textarea id="synopsis" name="synopsis" rows="3" placeholder="Ringkasan singkat film..."></textarea>
+                    <small class="field-error" data-error-for="synopsis"></small>
+                </div>
+
+                <div class="field">
+                    <label for="poster">Poster Film (JPG/PNG/WEBP, maks 5 MB)</label>
+                    <input type="file" id="poster" name="poster" accept="image/jpeg,image/png,image/webp">
+                    <small class="field-error" data-error-for="poster"></small>
+                    <div id="poster-preview" class="preview hidden"></div>
+                </div>
+
+                <div class="row">
+                    <button type="submit" class="btn btn-primary" id="btn-submit">Simpan Film</button>
+                    <button type="button" class="btn btn-outline hidden" id="btn-cancel">Batal Edit</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- DAFTAR KONTEN CREATOR -->
+        <section class="panel" aria-labelledby="studio-list-title">
+            <div class="panel-head">
+                <div>
+                    <h2 id="studio-list-title">Konten Saya</h2>
+                    <p class="muted small">Kelola film yang Anda publikasikan ke katalog FlipPlay.</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" id="btn-refresh">↻ Muat Ulang</button>
+            </div>
+
+            <div id="studio-alert" class="alert hidden" role="status"></div>
+            <div id="studio-status" aria-live="polite"></div>
+            <ul id="studio-list" class="grid"></ul>
+            <nav id="pagination" class="pagination" aria-label="Navigasi halaman"></nav>
+        </section>
+    </main>
+
+    <script type="module" src="/src/pages/studio.js"></script>
+</body>
+</html>
