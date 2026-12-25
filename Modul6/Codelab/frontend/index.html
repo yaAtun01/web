@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan — Katalog Buku</title>
+</head>
+<body>
+    <header class="topbar">
+        <div>
+            <h1>📚 Perpustakaan</h1>
+            <p class="muted">Frontend JavaScript murni (Vite) terhubung ke REST API Laravel</p>
+        </div>
+        <div id="session-box" class="session"></div>
+    </header>
+
+    <main class="layout">
+        <aside class="side">
+            <!-- LOGIN -->
+            <section class="panel" id="login-panel" aria-labelledby="login-title">
+                <h2 id="login-title">Login Admin</h2>
+                <form id="login-form" novalidate>
+                    <div class="field">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" value="admin@perpus.test" autocomplete="username">
+                        <small class="field-error" data-error-for="email"></small>
+                    </div>
+                    <div class="field">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" name="password" autocomplete="current-password">
+                        <small class="field-error" data-error-for="password"></small>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="btn-login">Login</button>
+                    <div class="alert hidden" id="login-alert" role="status"></div>
+                </form>
+            </section>
+
+            <!-- FORM TAMBAH / EDIT BUKU -->
+            <section class="panel hidden" id="book-panel" aria-labelledby="form-title">
+                <h2 id="form-title">Tambah Buku</h2>
+                <form id="book-form" novalidate>
+                    <input type="hidden" name="id">
+                    <div class="field">
+                        <label for="title">Judul</label>
+                        <input type="text" id="title" name="title" placeholder="Contoh: Laskar Pelangi">
+                        <small class="field-error" data-error-for="title"></small>
+                    </div>
+                    <div class="field">
+                        <label for="author">Penulis</label>
+                        <input type="text" id="author" name="author" placeholder="Contoh: Andrea Hirata">
+                        <small class="field-error" data-error-for="author"></small>
+                    </div>
+                    <div class="row">
+                        <button type="submit" class="btn btn-primary" id="btn-submit">Tambah Buku</button>
+                        <button type="button" class="btn hidden" id="btn-cancel-edit">Batal</button>
+                    </div>
+                    <div class="alert hidden" id="form-alert" role="status"></div>
+                </form>
+            </section>
+        </aside>
+
+        <!-- KATALOG -->
+        <section class="panel" aria-labelledby="catalog-title">
+            <div class="panel-head">
+                <h2 id="catalog-title">Katalog Buku</h2>
+                <button type="button" class="btn" id="btn-refresh">↻ Muat Ulang</button>
+            </div>
+            <div class="alert hidden" id="catalog-alert" role="status"></div>
+            <div id="catalog-status" aria-live="polite"></div>
+            <ul id="book-list" class="grid"></ul>
+            <nav id="pagination" class="pagination" aria-label="Navigasi halaman"></nav>
+        </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
